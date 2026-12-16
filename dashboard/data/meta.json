@@ -1,0 +1,43 @@
+{
+  "silver_tests_passed": 13,
+  "gold_tests_passed": 16,
+  "waterfall": {
+    "GitHub airline reviews": 41396,
+    "Kaggle rows (half blank)": 131895,
+    "Stacked reviews": 107343,
+    "Duplicates within a source": -4809,
+    "GitHub copies of Kaggle reviews": -23901,
+    "Silver reviews": 78633
+  },
+  "airlines": 365,
+  "period": "Aug 2002 – Jun 2019",
+  "text_aspect_labels": {
+    "check_in": "Check-in & bag drop",
+    "security_immigration": "Security & immigration",
+    "lounge": "Lounge",
+    "boarding": "Boarding & gate",
+    "delay_cancellation": "Delays & cancellations",
+    "connection_transfer": "Connection & transfer",
+    "cabin_crew": "Cabin crew",
+    "seat": "Seat & space",
+    "food_bev": "Food & drink",
+    "entertainment": "Entertainment",
+    "wifi": "Wi-Fi",
+    "cleanliness": "Cleanliness & toilets",
+    "baggage": "Baggage",
+    "ground_staff": "Ground staff",
+    "customer_service": "Customer service & refunds",
+    "price_value": "Price & value"
+  },
+  "not_in_form": [
+    "delay_cancellation",
+    "connection_transfer",
+    "baggage",
+    "customer_service",
+    "check_in",
+    "boarding",
+    "security_immigration",
+    "lounge",
+    "cleanliness"
+  ]
+}

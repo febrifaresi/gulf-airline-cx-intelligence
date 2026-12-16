@@ -1,0 +1,23 @@
+{
+  "A": [
+    "seat_comfort",
+    "cabin_service",
+    "food_bev",
+    "entertainment",
+    "ground_service",
+    "value_for_money",
+    "cabin",
+    "traveller_type",
+    "is_connecting"
+  ],
+  "B": [
+    "seat_comfort",
+    "cabin_service",
+    "food_bev",
+    "entertainment",
+    "ground_service",
+    "cabin",
+    "traveller_type",
+    "is_connecting"
+  ]
+}

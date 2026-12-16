@@ -1,0 +1,17 @@
+pandas>=2.2
+pyarrow>=15
+duckdb>=1.0
+tabulate
+scikit-learn
+lightgbm
+shap
+matplotlib
+ftfy
+python-calamine
+statsmodels
+nbformat
+nbconvert
+ipykernel
+vaderSentiment
+joblib
+# optional: anthropic (for src/llm_aspects.py)
