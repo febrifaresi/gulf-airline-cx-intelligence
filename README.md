@@ -6,8 +6,7 @@ An end-to-end data science project: raw public review data → cleaned data mode
 
 > Status: **in progress**. Data pipeline (bronze → silver → gold, 29 data tests), EDA, driver model, text analysis and Streamlit dashboard done. Next: deck.
 
-**Live dashboard:** _link after deploying to Streamlit Community Cloud_ · see [`dashboard/README.md`](dashboard/README.md)
-**Repository:** https://github.com/febrifaresi/gulf-airline-cx-intelligence
+**Live dashboard:** [gulf-airline-cx.streamlit.app](https://gulf-airline-cx.streamlit.app) · see [`dashboard/README.md`](dashboard/README.md)
 
 **Start here:** the four notebooks in [`notebooks/`](notebooks/) tell the story with code and output: `01_data_pipeline`, `02_eda`, `03_driver_model`, `04_text_analysis`.
 
