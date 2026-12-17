@@ -1,0 +1,13 @@
+<section id="method">
+<p class="eyebrow">Appendix A · Method</p>
+<h2 style="width:1600px;">From scraped reviews to tested models</h2>
+<div class="steps">
+<div class="step"><p class="num">01 · Bronze</p><h3>Land as is</h3><p>Two Skytrax datasets, OurAirports and OpenFlights stored as Parquet with lineage columns. Profiling report on every table.</p></div>
+<div class="step"><p class="num">02 · Silver</p><h3>One clean table</h3><p>One schema; mojibake repaired in 28k reviews; rating 0 → null; airline names + IATA; routes parsed into origin, transit, destination; 28,710 duplicates removed. 13 tests.</p></div>
+<div class="step"><p class="num">03 · Gold</p><h3>Star schema</h3><p>Review and aspect facts, text-sentiment fact; airline, city (three roles), date, cabin, traveller, aircraft, aspect dimensions; Unknown member key 0. 16 tests.</p></div>
+<div class="step"><p class="num">04 · Models</p><h3>Explain, then test</h3><p>Driver model (logistic vs LightGBM, SHAP, time split); hub-penalty logistic regressions; topic tagging + domain sentiment model, validated on LLM-labelled sentences.</p></div>
+</div>
+<p class="lead" style="margin-top:48px;width:1600px;">Delivered as reusable Python modules, four executed notebooks, a model card and a Streamlit dashboard.</p>
+<p class="source">Python, pandas, DuckDB, scikit-learn, LightGBM, SHAP, statsmodels, ftfy, Plotly, Streamlit.</p>
+<aside>Each layer has its own tests, and the build refuses to write a layer when a test fails. The notebooks call the same code as the pipeline, so numbers agree everywhere.</aside>
+</section>

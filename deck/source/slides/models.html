@@ -1,0 +1,29 @@
+<section id="models">
+<p class="eyebrow">Appendix B · Model performance</p>
+<h2 style="width:1600px;">Simple models are enough; validation is on unseen data</h2>
+<div class="two-col">
+<div class="col"><h3>Driver model · test 2018 – Jun 2019</h3>
+<table class="tbl">
+<tr><th>Model</th><th>ROC-AUC</th><th>Brier</th></tr>
+<tr><td>Prior (training rate)</td><td>0.500</td><td>0.246</td></tr>
+<tr><td>Logistic regression A</td><td>0.989</td><td>0.035</td></tr>
+<tr><td>LightGBM A</td><td>0.989</td><td>0.034</td></tr>
+<tr><td>Logistic regression B</td><td>0.980</td><td>0.049</td></tr>
+<tr class="hl"><td>LightGBM B (explanations)</td><td>0.981</td><td>0.048</td></tr>
+</table>
+<p style="font-size:24px;color:#6B7385;">A = with value for money, B = without. 13,950 test reviews; recommend rate drifts from 51% (train) to 32% (test).</p>
+</div>
+<div class="col"><h3>Text analysis · 80 held-out sentences</h3>
+<table class="tbl">
+<tr><th>Measure</th><th>VADER</th><th>Domain model</th></tr>
+<tr><td>Accuracy, positive / negative</td><td>56%</td><td>79%</td></tr>
+<tr><td>Recall of negative sentences</td><td>48%</td><td>75%</td></tr>
+<tr><td>Precision of negative sentences</td><td>84%</td><td>77%</td></tr>
+<tr class="hl"><td>Topic tagging precision / recall</td><td colspan="2">95% / 67%</td></tr>
+</table>
+<p style="font-size:24px;color:#6B7385;">Labels by an LLM annotator before seeing model output; a 120-sentence dev set tuned patterns and thresholds.</p>
+</div>
+</div>
+<p class="source">Details: reports/model_card.md and reports/text_findings.md.</p>
+<aside>Logistic regression matches LightGBM, so in production the simpler model would do. The model is calibrated to the training years and slightly over-predicts in the more negative test years.</aside>
+</section>

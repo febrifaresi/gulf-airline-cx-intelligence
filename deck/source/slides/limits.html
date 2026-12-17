@@ -1,0 +1,27 @@
+<section id="limits">
+<p class="eyebrow">Caveats and next steps</p>
+<h2 style="width:1600px;">What this analysis can and cannot say</h2>
+<div class="two-col">
+<div class="col"><h3 class="tag-good">Holds up</h3>
+<ul>
+<li>Comparisons between airlines and against the platform each year</li>
+<li>The ranking of drivers, stable on years the model never saw</li>
+<li>A hub penalty that stays significant under every set of controls</li>
+</ul></div>
+<div class="col"><h3 class="tag-care">Read with care</h3>
+<ul>
+<li>Self-selected reviews: 24% give 1/10, so levels are biased</li>
+<li>Associations, not causes; what-ifs hold the rest of the trip fixed</li>
+<li>Data ends in June 2019, a pre-pandemic baseline</li>
+<li>Keyword tagging misses about a third of topic mentions</li>
+</ul></div>
+<div class="col"><h3>Next steps</h3>
+<ul>
+<li>Run the ready LLM extractor on all reviews and compare</li>
+<li>Add post-2019 reviews to test whether the gaps persist</li>
+<li>Join operational data: on-time performance, misconnects, bag mishandling</li>
+</ul></div>
+</div>
+<p class="source">Full limitations: reports/model_card.md and reports/text_findings.md in the repository.</p>
+<aside>Being explicit about what the data cannot say is part of the result. The comparisons and the ranking are robust; the absolute levels and causal claims are not.</aside>
+</section>

@@ -1,0 +1,17 @@
+<section id="drivers">
+<p class="eyebrow">Finding 2 · Drivers</p>
+<h2 style="width:1600px;">Ground service and cabin staff drive recommendation; entertainment matters least</h2>
+<div class="chart-row">
+<div class="chart-text">
+<p>A driver model predicts “would recommend” from the ratings, cabin, traveller type and itinerary; SHAP shows what moves the answer most.</p>
+<div class="facts">
+<div class="fact"><span class="v">1.71</span><span class="t">ground service, the strongest driver</span></div>
+<div class="fact"><span class="v">1.07</span><span class="t">cabin staff service</span></div>
+<div class="fact"><span class="v">0.20</span><span class="t">inflight entertainment, the weakest</span></div>
+</div>
+</div>
+<div class="chart-card"><img src="/_blob/f68749e50881ce28e4d3f88c19b5ca9f" alt="Horizontal bar chart of mean absolute SHAP values for model A and model B. In model B ground service is 1.71, cabin staff service 1.07, seat comfort 0.88, food and beverages 0.58, entertainment 0.20; cabin class, traveller type and connecting flight are 0.05 or less. In model A value for money dominates at 2.34."></div>
+</div>
+<p class="source">Mean |SHAP| (log-odds), model B: value for money left out, as it summarises the trip. LightGBM, 37,267 reviews, tested on 2018 – Jun 2019 (AUC 0.98).</p>
+<aside>Ratings and the recommend answer come from the same form, so the model is very accurate by construction. Its value is the ranking of drivers, which is stable on years the model never saw.</aside>
+</section>

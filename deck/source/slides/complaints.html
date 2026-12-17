@@ -1,0 +1,16 @@
+<section id="complaints">
+<p class="eyebrow">Finding 6 · Voice of the passenger</p>
+<h2 style="width:1600px;">The rating form misses the operational side, where Emirates and Etihad trail most</h2>
+<div class="chart-row">
+<div class="chart-text">
+<p>The form has no rating for delays, connections, baggage or customer service. Every sentence of every review was tagged by topic and scored for sentiment.</p>
+<div class="facts">
+<div class="fact"><span class="v">2–3×</span><span class="t">Qatar’s rate of customer-service and baggage complaints, at Emirates and Etihad</span></div>
+<div class="fact"><span class="v">79%</span><span class="t">sentiment accuracy on a held-out labelled sample, vs 56% for an off-the-shelf lexicon</span></div>
+</div>
+</div>
+<div class="chart-card"><img src="/_blob/cd7800a0280e9f51b40c40c1c115fe65" alt="Heatmap of the share of reviews with a negative mention by topic and airline. Customer service and refunds: Emirates 18%, Etihad 26%, Qatar 8%, Singapore 9%, Turkish 26%. Baggage: Emirates 11%, Etihad 17%, Qatar 6%, Singapore 5%, Turkish 18%. Cabin crew: Emirates 25%, Etihad 26%, Qatar 10%."></div>
+</div>
+<p class="source">Keyword topic tagging (95% precision, 67% recall) + TF-IDF sentiment model trained on 75k reviews, validated on 80 LLM-labelled sentences.</p>
+<aside>Off-the-shelf sentiment missed half of the complaints, because airline language is implicit: “I would not travel with them again” has no negative word. A domain model trained on the reviews themselves fixed that.</aside>
+</section>

@@ -1,0 +1,13 @@
+<section id="data">
+<p class="eyebrow">What we analysed</p>
+<h2 style="width:1600px;">78,633 passenger reviews, cleaned into a tested star schema</h2>
+<div class="stats">
+<div class="stat"><p class="n">78,633</p><p>unique reviews after removing 28,710 duplicates from two scraped sources</p></div>
+<div class="stat"><p class="n">365</p><p>airlines, with five long-haul hub carriers as the peer set</p></div>
+<div class="stat"><p class="n">29</p><p>automated data tests in the silver and gold layers; the build stops on any failure</p></div>
+<div class="stat"><p class="n">200</p><p>sentences hand-labelled by an LLM annotator to validate the text analysis</p></div>
+</div>
+<p class="lead" style="width:1500px;">Peer set: Emirates, Etihad, Qatar Airways, Singapore Airlines and Turkish Airlines, each selling connections through one hub. Aug 2002 – Jun 2019, a pre-pandemic baseline.</p>
+<p class="source">Sources: Skytrax reviews (GitHub and Kaggle datasets), OurAirports, OpenFlights. Pipeline: bronze → silver → gold, Python + DuckDB.</p>
+<aside>Two public datasets scraped from the same site overlapped heavily, so most of the cleaning was de-duplication, encoding repair and parsing free-text routes into origin, transit and destination.</aside>
+</section>
