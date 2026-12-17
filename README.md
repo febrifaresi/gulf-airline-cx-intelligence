@@ -4,14 +4,16 @@ What drives passengers to recommend an airline, and where do Emirates and Etihad
 
 An end-to-end data science project: raw public review data → cleaned data model → machine learning and LLM text analysis → business recommendations, delivered as a dashboard and an executive deck.
 
-> Status: **in progress**. Data pipeline (bronze → silver → gold, 29 data tests), EDA, driver model, text analysis and Streamlit dashboard done. Next: deck.
+> Status: **complete**. Data pipeline (bronze → silver → gold, 29 data tests), EDA, driver model, text analysis, Streamlit dashboard and presentation deck.
 
 **Live dashboard:** [gulf-airline-cx.streamlit.app](https://gulf-airline-cx.streamlit.app) · see [`dashboard/README.md`](dashboard/README.md)
 
+**Presentation:** [`deck/Gulf Airline CX Intelligence.pdf`](<deck/Gulf Airline CX Intelligence.pdf>) (15 slides) · see [`deck/README.md`](deck/README.md)
+
 **Start here:** the four notebooks in [`notebooks/`](notebooks/) tell the story with code and output: `01_data_pipeline`, `02_eda`, `03_driver_model`, `04_text_analysis`.
 
-## Key findings so far
-Full write-up: [`reports/eda_findings.md`](reports/eda_findings.md).
+## Key findings
+Full write-ups: [`reports/eda_findings.md`](reports/eda_findings.md), [`reports/model_card.md`](reports/model_card.md), [`reports/text_findings.md`](reports/text_findings.md).
 
 1. **Qatar and Singapore pulled away; Emirates slid to the platform average; Etihad sits below it.** Measured against the platform-wide recommend rate for the same year, because that rate itself fell from 53% to 31% between 2014 and 2019.
 2. **Emirates leads on the aspect that matters least.** It has the best inflight entertainment in the peer set, but trails most on cabin staff service (−1.06 vs Qatar) and ground service (−0.88 vs Singapore), two of the aspects most strongly linked to recommending.
@@ -49,7 +51,7 @@ reports/     data-quality and model reports
 docs/        data model and methodology
 models/      trained models and feature list
 dashboard/   Streamlit app + its small, text-free data
-deck/        presentation exports
+deck/        presentation PDF + slide source
 ```
 
 ## Pipeline
@@ -61,13 +63,13 @@ deck/        presentation exports
 | 4. Gold star schema (7 dims, 2 facts, 16 tests) | `src/gold_model.py` | `data/gold/*.parquet`, `reports/gold_build_report.md` |
 | 5. EDA | `src/eda.py` | `reports/eda_findings.md`, `reports/figures/` |
 | 6. Driver model (logistic vs LightGBM, SHAP, what-ifs, hub test) | `src/driver_model.py` | `reports/model_card.md`, `reports/model_results.md`, `models/` |
-| Notebooks (executed) | `src/build_notebooks.py` | `notebooks/01-03` |
+| Notebooks (executed) | `src/build_notebooks.py` | `notebooks/01-04` |
 | 7. Text aspects + domain sentiment model, validated on LLM-annotated samples | `src/text_aspects.py` | `data/gold/fact_aspect_sentiment.parquet`, `models/sentiment_tfidf_lr.joblib` |
 | 8. Text analysis (complaints, hub penalty with text) | `src/text_analysis.py` | `reports/text_findings.md`, `reports/text_results.md` |
 | Optional LLM extractor (not run: no API key in build) | `src/llm_aspects.py` | `fact_aspect_sentiment_llm.parquet` |
 | 9. Dashboard export (text-free tables) | `src/export_dashboard_data.py` | `dashboard/data/` |
 | 10. Streamlit dashboard (5 pages, filters) | `dashboard/app.py` | live link above |
-| 11. Deck | coming next | |
+| 11. Presentation deck (15 slides) | `deck/` | PDF + slide source |
 
 ## How to run
 ```bash
